@@ -1,0 +1,14 @@
+# 编译产物
+*.exe
+*.out
+*.o
+*.obj
+
+# 编辑器/IDE
+.vscode/
+.idea/
+*.user
+
+# 系统文件
+Thumbs.db
+Desktop.ini
